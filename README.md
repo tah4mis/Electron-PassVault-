@@ -127,9 +127,6 @@ Bu proje MIT lisansı altında lisanslanmıştır.
 - Uygulama verileri yerel olarak saklanır, yedek almayı unutmayın
 - Güvenlik için güçlü bir master şifre seçin
 
-## 📞 Destek
-
-Herhangi bir sorun yaşarsanız veya öneriniz varsa, lütfen issue açın.
 
 ---
 
